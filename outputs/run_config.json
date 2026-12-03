@@ -1,0 +1,58 @@
+{
+  "profiles": [
+    {
+      "name": "conservative",
+      "window_days": 21,
+      "min_warmup_days": 2,
+      "buy_percentile": 15.0,
+      "sell_percentile": 85.0,
+      "min_profit_margin_pct": 15.0,
+      "sizing_mode": "proportional",
+      "min_power_fraction": 0.25,
+      "idle_tolerance_hours": 48.0,
+      "idle_percentile_relax": 5.0,
+      "idle_margin_relax_pct": 5.0,
+      "active_markets": [
+        "market_1",
+        "market_2"
+      ],
+      "step_hours": 0.5
+    },
+    {
+      "name": "moderate",
+      "window_days": 14,
+      "min_warmup_days": 1,
+      "buy_percentile": 20.0,
+      "sell_percentile": 80.0,
+      "min_profit_margin_pct": 5.0,
+      "sizing_mode": "proportional",
+      "min_power_fraction": 0.25,
+      "idle_tolerance_hours": 24.0,
+      "idle_percentile_relax": 10.0,
+      "idle_margin_relax_pct": 5.0,
+      "active_markets": [
+        "market_1",
+        "market_2"
+      ],
+      "step_hours": 0.5
+    },
+    {
+      "name": "aggressive",
+      "window_days": 7,
+      "min_warmup_days": 1,
+      "buy_percentile": 30.0,
+      "sell_percentile": 70.0,
+      "min_profit_margin_pct": 0.0,
+      "sizing_mode": "proportional",
+      "min_power_fraction": 0.4,
+      "idle_tolerance_hours": 12.0,
+      "idle_percentile_relax": 10.0,
+      "idle_margin_relax_pct": 0.0,
+      "active_markets": [
+        "market_1",
+        "market_2"
+      ],
+      "step_hours": 0.5
+    }
+  ]
+}
